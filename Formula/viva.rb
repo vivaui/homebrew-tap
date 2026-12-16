@@ -1,28 +1,28 @@
 class Viva < Formula
   desc "Build, package and live-reload Viva desktop applications"
   homepage "https://vivaui.dev"
-  version "0.7.0"
+  version "0.7.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_darwin_arm64.tar.gz"
-      sha256 "f07855e033315e6b196fcd524a7570e306bb971f6e238b5a8b80d2844352d38d"
+      url "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_darwin_arm64.tar.gz"
+      sha256 "2d1cddf21c351e55990f5a4015ea7ed64289cbf98c68307924e6e8593b4ca4c0"
     end
     on_intel do
-      url "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_darwin_amd64.tar.gz"
-      sha256 "6adc93c55c1101bb92f0e1988c6d4032868931d753891d68d330fb221f91433b"
+      url "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_darwin_amd64.tar.gz"
+      sha256 "44d86b0421e6db1dc5e1db8168670b2c808433b346aed25be3bf44fe161fae1d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_linux_arm64.tar.gz"
-      sha256 "f493b0bc7a6c242aded48729dea094f5df7e897a0aec2219bd03ffa497bdc519"
+      url "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_linux_arm64.tar.gz"
+      sha256 "80b8f1f7c2f7a5f58f6b85ba7ff3f39a219c4b6a122d428286f9d488e2a78666"
     end
     on_intel do
-      url "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_linux_amd64.tar.gz"
-      sha256 "b6df59b499308ecd0ab26fc8a88da1b66feb43709dbb59a681e4a8d8cc2143fa"
+      url "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_linux_amd64.tar.gz"
+      sha256 "826441f5488a9bc904f6006a4d1883eda884c33b135e05c948b67e026d67b7c6"
     end
   end
 

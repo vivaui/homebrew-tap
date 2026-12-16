@@ -1,16 +1,16 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Build, package and live-reload Viva desktop applications",
   "homepage": "https://vivaui.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_windows_amd64.zip",
-      "hash": "daf8a3ff406488b7b000df9447d8d13f33d9f311a1a17eb51443dedb30064b9e"
+      "url": "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_windows_amd64.zip",
+      "hash": "5b92473c19138ff7d9ca8e086d16cfb91bdbdde0d9cc2145f140092767e6f0c8"
     },
     "arm64": {
-      "url": "https://github.com/vivaui/viva/releases/download/v0.7.0/viva_v0.7.0_windows_arm64.zip",
-      "hash": "90da659422776fd0bfe308cd4b36a851a9183d3a1a039f4f2808ef6146b43032"
+      "url": "https://github.com/vivaui/viva/releases/download/v0.7.1/viva_v0.7.1_windows_arm64.zip",
+      "hash": "9646bd59445da818fdb4647cd7e093851852b9ae9bc99ea298e5c1efa1fdad0f"
     }
   },
   "bin": "viva.exe",
